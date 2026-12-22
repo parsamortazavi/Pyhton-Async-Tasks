@@ -1,90 +1,51 @@
-\# Python Async Tasks
+# Python Async Tasks
 
+A Python project demonstrating asynchronous programming with Python's
+built-in `asyncio` library.
 
+## Overview
 
-A simple Python project demonstrating asynchronous programming using `asyncio`.
+This project demonstrates how multiple asynchronous tasks can run
+concurrently without blocking the execution of the program.
 
+## Features
 
+-   Asynchronous functions using `async def`
+-   Task creation with `asyncio.create_task()`
+-   Concurrent execution with `asyncio.gather()`
+-   Execution time measurement using `time.perf_counter()`
 
-\## Overview
+## Requirements
 
+-   Python 3.10 or later
 
-
-This project runs three asynchronous tasks concurrently using Python's `asyncio` library.
-
-
-
-Each task waits for a different amount of time, allowing us to observe how concurrent execution works.
-
-
-
-\## Features
-
-
-
-\- Asynchronous functions with `async def`
-
-\- Running tasks concurrently with `asyncio.create\_task()`
-
-\- Waiting for multiple tasks using `asyncio.gather()`
-
-\- Measuring execution time with `time.perf\_counter()`
-
-
-
-\## Requirements
-
-
-
-\- Python 3.10 or later
-
-
-
-\## How to Run
-
-
+## Installation
 
 Clone the repository:
 
-
-
-```bash
-
+``` bash
 git clone https://github.com/parsamortazavi/Pyhton-Async-Tasks.git
-
 cd Pyhton-Async-Tasks
-
 ```
 
-
+## Usage
 
 Run the program:
 
-
-
-```bash
-
+``` bash
 python main.py
-
 ```
 
+## Concepts Covered
 
+-   Python Coroutines
+-   Asynchronous Programming
+-   Task Scheduling
+-   Concurrent Execution
+-   Performance Measurement
 
-\## Concepts Learned
+## Author
 
+**SEYEDPARSA MORTAZAVI**
 
-
-This project demonstrates the basics of Python asynchronous programming and how multiple tasks can run concurrently without blocking each other.
-
-
-
-\## Author
-
-
-
-\*\*SEYEDPARSA MORTAZAVI\*\*
-
-
-
-\[GitHub Profile](https://github.com/parsamortazavi)
-
+GitHub: [@parsamortazavi](https://github.com/parsamortazavi)
